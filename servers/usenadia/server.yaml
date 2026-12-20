@@ -1,0 +1,26 @@
+name: usenadia
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - social-media
+    - scheduling
+    - remote
+about:
+  title: UseNadia
+  description: >-
+    Schedule and publish posts to Instagram, TikTok, YouTube, Facebook,
+    Pinterest, LinkedIn, X, Threads, Bluesky, Mastodon, Discord, Telegram and
+    Google Business Profile, read channel analytics, reply to comments and DMs,
+    and set up comment-to-DM automations on Instagram.
+  icon: https://www.google.com/s2/favicons?domain=usenadia.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://app.usenadia.com/api/mcp-oauth
+oauth:
+  - provider: usenadia
+    secret: usenadia.personal_access_token
+    env: USENADIA_PERSONAL_ACCESS_TOKEN
